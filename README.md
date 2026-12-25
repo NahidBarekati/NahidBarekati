@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/profile-header.svg" width="100%" alt="Nahid Barekati, backend engineer" />
+</div>
+
 # Nahid Barekati
 
 **Senior Software Engineer · Backend & AI Integration**
@@ -28,3 +32,7 @@ Open to remote freelance and contract work · Iran (UTC+3:30) · [LinkedIn](http
 ## Toolbox
 
 `TypeScript` `Node.js` `NestJS` `PostgreSQL` `Redis` `RabbitMQ` `Kafka` `WebSocket` `Docker` `AWS` `Laravel` `Web3.js` `Dify` `n8n`
+
+<div align="center">
+  <img src="./assets/footer-cta.svg" width="100%" alt="Clean code, scalable systems, real impact" />
+</div>
