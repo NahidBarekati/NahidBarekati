@@ -8,7 +8,7 @@
 
 I build the backend parts where a mistake costs money: payment gateways, matching engines, real-time services, and AI agents that act only after a person approves.
 
-Open to remote freelance and contract work · Iran (UTC+3:30) · [LinkedIn](https://www.linkedin.com/in/nahid-barekati) · [Email](mailto:nahidbarekati.ir@gmail.com)
+Open to remote freelance and contract work · Iran (UTC+3:30) · [LinkedIn](https://www.linkedin.com/in/nahid-barekati) · [Email](mailto:nahidbarekati.ir@gmail.com) · [Website](https://nahidbarekati.ir)
 
 ## Projects
 
