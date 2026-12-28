@@ -14,6 +14,7 @@ Open to remote freelance and contract work · Iran (UTC+3:30) · [LinkedIn](http
 
 | Project | What it shows |
 |---|---|
+| [**payment-gateway**](https://github.com/NahidBarekati/payment-gateway) | Idempotent payments, double-entry ledger and outbox on PostgreSQL, with [load test results](https://github.com/NahidBarekati/payment-gateway/blob/main/docs/BENCHMARKS.md) |
 | [**approval-gate**](https://github.com/NahidBarekati/approval-gate) | Human approval for AI agent actions: exactly what was approved runs, at most once |
 | [**order-book**](https://github.com/NahidBarekati/order-book) · [live demo](https://nahidbarekati.github.io/order-book/) | A matching engine with price-time priority, checked against a reference model with random orders |
 | [**webhook-relay**](https://github.com/NahidBarekati/webhook-relay) | Signed webhooks: replay protection, retries with backoff, secret rotation |
