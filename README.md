@@ -14,6 +14,7 @@ Open to remote freelance and contract work · Iran (UTC+3:30) · [LinkedIn](http
 
 | Project | What it shows |
 |---|---|
+| [**hot-account**](https://github.com/NahidBarekati/hot-account) | System design under load: five ways to keep a busy merchant balance correct, with the measurements and the business trade-offs |
 | [**payment-gateway**](https://github.com/NahidBarekati/payment-gateway) | Idempotent payments, double-entry ledger and outbox on PostgreSQL, with [load test results](https://github.com/NahidBarekati/payment-gateway/blob/main/docs/BENCHMARKS.md) |
 | [**approval-gate**](https://github.com/NahidBarekati/approval-gate) | Human approval for AI agent actions: exactly what was approved runs, at most once |
 | [**order-book**](https://github.com/NahidBarekati/order-book) · [live demo](https://nahidbarekati.github.io/order-book/) | A matching engine with price-time priority, checked against a reference model with random orders |
